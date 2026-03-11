@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cake Slice | Premium Cake Shop & Cafe in Sahakar Nagar</title>
+  <meta
+    name="description"
+    content="Cake Slice - Premium cake shop and cafe in Sahakar Nagar. Mini Cakes starting at ₹120, Dessert Bowls starting at ₹99, custom cakes, eggless options, delivery available."
+  />
+  <meta name="theme-color" content="#f7f1e8" />
+  <style>
+    :root{
+      --bg:#fbf7f1;
+      --bg-soft:#fffdf9;
+      --card:#fffaf3;
+      --text:#2c1d14;
+      --muted:#6d5c50;
+      --gold:#c79a4b;
+      --gold-dark:#9a6f2d;
+      --brown:#4b2f20;
+      --brown-2:#6a3b28;
+      --accent:#ffedd7;
+      --line:rgba(120,86,49,0.14);
+      --shadow:0 12px 35px rgba(75,47,32,0.10);
+      --radius:26px;
+      --radius-sm:18px;
+      --wa:#25D366;
+      --red:#b33b2f;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(199,154,75,.10), transparent 22%),
+        radial-gradient(circle at bottom left, rgba(255,210,160,.18), transparent 20%),
+        var(--bg);
+      color:var(--text);
+    }
+
+    img{
+      max-width:100%;
+      display:block;
+      border-radius:22px;
+    }
+
+    a{text-decoration:none;color:inherit}
+
+    .container{
+      width:min(1180px, calc(100% - 28px));
+      margin:auto;
+    }
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:40;
+      backdrop-filter: blur(10px);
+      background:rgba(251,247,241,0.84);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:14px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      min-width:0;
+    }
+
+    .brand-badge{
+      width:48px;
+      height:48px;
+      border-radius:16px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg, #f7dca7, #b77a2d);
+      color:#fff;
+      font-size:22px;
+      box-shadow:var(--shadow);
+      flex:0 0 auto;
+    }
+
+    .brand-text{
+      min-width:0;
+    }
+
+    .brand-text h1{
+      margin:0;
+      font-size:1.08rem;
+      letter-spacing:.6px;
+      color:var(--brown);
+    }
+
+    .brand-text p{
+      margin:3px 0 0;
+      color:var(--muted);
+      font-size:.87rem;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+
+    .nav-links a{
+      padding:10px 14px;
+      border-radius:999px;
+      color:var(--brown);
+      font-weight:600;
+      font-size:.92rem;
+    }
+
+    .nav-links a:hover{
+      background:#fff4e6;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      border:none;
+      outline:none;
+      cursor:pointer;
+      font-weight:700;
+      border-radius:999px;
+      padding:14px 22px;
+      transition:.25s ease;
+      font-size:.98rem;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color:#fff;
+      box-shadow:0 10px 25px rgba(151,103,34,0.28);
+    }
+
+    .btn-primary:hover{transform:translateY(-2px)}
+
+    .btn-outline{
+      background:#fff;
+      color:var(--brown);
+      border:1px solid rgba(120,86,49,.15);
+    }
+
+    .btn-wa{
+      background:var(--wa);
+      color:#fff;
+      box-shadow:0 10px 22px rgba(37,211,102,.24);
+    }
+
+    .hero{
+      padding:34px 0 20px;
+    }
+
+    .hero-wrap{
+      display:grid;
+      grid-template-columns:1.06fr .94fr;
+      gap:22px;
+      align-items:stretch;
+    }
+
+    .hero-left{
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.78), rgba(255,248,239,.95)),
+        linear-gradient(135deg, #fff8f0, #fff2df);
+      border:1px solid var(--line);
+      border-radius:34px;
+      padding:34px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-left::before{
+      content:"";
+      position:absolute;
+      inset:auto -40px -50px auto;
+      width:180px;
+      height:180px;
+      background:radial-gradient(circle, rgba(199,154,75,.18), transparent 65%);
+      pointer-events:none;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-weight:700;
+      color:var(--gold-dark);
+      background:#fff8ee;
+      border:1px solid rgba(199,154,75,.18);
+      border-radius:999px;
+      padding:10px 14px;
+      font-size:.9rem;
+      margin-bottom:16px;
+    }
+
+    .hero-left h2{
+      margin:0;
+      font-size:clamp(2rem, 4vw, 4.2rem);
+      line-height:1.02;
+      color:var(--brown);
+      letter-spacing:-1px;
+    }
+
+    .hero-left h2 span{
+      color:var(--gold-dark);
+    }
+
+    .hero-left p{
+      margin:16px 0 0;
+      font-size:1.05rem;
+      line-height:1.7;
+      color:var(--muted);
+      max-width:60ch;
+    }
+
+    .hero-points{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin:22px 0 26px;
+    }
+
+    .hero-points span{
+      padding:10px 14px;
+      border-radius:999px;
+      background:#fff;
+      border:1px solid var(--line);
+      color:var(--brown-2);
+      font-weight:700;
+      font-size:.92rem;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .hero-right{
+      position:relative;
+      min-height:520px;
+    }
+
+    .hero-card{
+      height:100%;
+      border-radius:34px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+      border:1px solid var(--line);
+      position:relative;
+      min-height:520px;
+      background:#ead8be;
+    }
+
+    .hero-card img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:0;
+    }
+
+    .hero-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, rgba(32,17,8,.10), rgba(32,17,8,.55));
+    }
+
+    .price-stack{
+      position:absolute;
+      left:20px;
+      right:20px;
+      bottom:20px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+    }
+
+    .price-box{
+      background:rgba(255,251,245,.92);
+      border:1px solid rgba(255,255,255,.35);
+      backdrop-filter: blur(7px);
+      border-radius:24px;
+      padding:18px 18px 16px;
+      box-shadow:0 10px 26px rgba(46,26,12,.18);
+    }
+
+    .price-box small{
+      display:block;
+      color:var(--muted);
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.9px;
+      margin-bottom:5px;
+      font-size:.74rem;
+    }
+
+    .price-box strong{
+      display:block;
+      color:var(--brown);
+      font-size:1.55rem;
+      line-height:1.1;
+    }
+
+    .section{
+      padding:34px 0;
+    }
+
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:18px;
+      flex-wrap:wrap;
+    }
+
+    .section-head h3{
+      margin:0;
+      font-size:clamp(1.55rem, 2.2vw, 2.5rem);
+      color:var(--brown);
+      line-height:1.08;
+    }
+
+    .section-head p{
+      margin:8px 0 0;
+      color:var(--muted);
+      max-width:720px;
+      line-height:1.7;
+    }
+
+    .mini-grid{
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:16px;
+    }
+
+    .mini-card{
+      background:linear-gradient(180deg, #fffefb, #fff6eb);
+      border:1px solid var(--line);
+      border-radius:26px;
+      padding:22px;
+      box-shadow:var(--shadow);
+      transition:.25s ease;
+    }
+
+    .mini-card:hover{
+      transform:translateY(-4px);
+    }
+
+    .mini-icon{
+      width:52px;
+      height:52px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg, #f7dca7, #c78b39);
+      color:#fff;
+      font-size:22px;
+      margin-bottom:14px;
+    }
+
+    .mini-card h4{
+      margin:0 0 6px;
+      color:var(--brown);
+      font-size:1.1rem;
+    }
+
+    .mini-card p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.65;
+      font-size:.95rem;
+    }
+
+    .special-band{
+      margin-top:18px;
+      background:linear-gradient(135deg, #4a2a1e, #7a4b2d);
+      color:#fff;
+      border-radius:30px;
+      padding:24px;
+      box-shadow:var(--shadow);
+      display:grid;
+      grid-template-columns:1.25fr .75fr;
+      gap:18px;
+      align-items:center;
+    }
+
+    .special-band h4{
+      margin:0 0 8px;
+      font-size:1.6rem;
+    }
+
+    .special-band p{
+      margin:0;
+      color:rgba(255,255,255,.85);
+      line-height:1.7;
+    }
+
+    .special-pills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:flex-end;
+    }
+
+    .special-pills span{
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.14);
+      border-radius:999px;
+      padding:12px 16px;
+      font-weight:700;
+      white-space:nowrap;
+    }
+
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:16px;
+    }
+
+    .menu-card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:26px;
+      padding:20px;
+      box-shadow:var(--shadow);
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+    }
+
+    .menu-card h4{
+      margin:0 0 8px;
+      font-size:1.15rem;
+      color:var(--brown);
+    }
+
+    .menu-card p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.55;
+      font-size:.92rem;
+    }
+
+    .menu-price{
+      text-align:right;
+      min-width:122px;
+      background:#fff;
+      border:1px solid rgba(120,86,49,.10);
+      border-radius:18px;
+      padding:12px;
+    }
+
+    .menu-price small{
+      display:block;
+      color:var(--muted);
+      font-size:.78rem;
+      margin-bottom:5px;
+      font-weight:700;
+    }
+
+    .menu-price strong{
+      color:var(--red);
+      font-size:1.15rem;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:1.05fr .95fr .95fr;
+      gap:16px;
+    }
+
+    .gallery-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:28px;
+      overflow:hidden;
+      box-shadow:var(--shadow);
+    }
+
+    .gallery-card img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      min-height:100%;
+      border-radius:0;
+    }
+
+    .gallery-tall{
+      min-height:520px;
+    }
+
+    .gallery-column{
+      display:grid;
+      gap:16px;
+    }
+
+    .gallery-small{
+      min-height:250px;
+    }
+
+    .trust-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      align-items:stretch;
+    }
+
+    .trust-card{
+      background:linear-gradient(180deg, #fffefb, #fff8ef);
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:26px;
+      box-shadow:var(--shadow);
+    }
+
+    .trust-card h4{
+      margin:0 0 10px;
+      color:var(--brown);
+      font-size:1.35rem;
+    }
+
+    .trust-card p{
+      margin:0 0 16px;
+      color:var(--muted);
+      line-height:1.72;
+    }
+
+    .feature-list{
+      display:grid;
+      gap:12px;
+    }
+
+    .feature-item{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      background:#fff;
+      border:1px solid rgba(120,86,49,.10);
+      border-radius:18px;
+      padding:14px;
+    }
+
+    .feature-dot{
+      width:32px;
+      height:32px;
+      border-radius:50%;
+      background:linear-gradient(135deg, #f7dca7, #c48c3a);
+      color:#fff;
+      display:grid;
+      place-items:center;
+      font-size:15px;
+      flex:0 0 auto;
+      margin-top:2px;
+    }
+
+    .feature-item strong{
+      display:block;
+      margin-bottom:4px;
+      color:var(--brown);
+    }
+
+    .feature-item span{
+      color:var(--muted);
+      line-height:1.6;
+      font-size:.94rem;
+    }
+
+    .cta-box{
+      background:
+        linear-gradient(135deg, rgba(74,42,30,.97), rgba(120,75,44,.94)),
+        url('shop-front.jpg') center/cover;
+      color:#fff;
+      border-radius:34px;
+      padding:32px;
+      box-shadow:var(--shadow);
+      border:1px solid rgba(255,255,255,.08);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .cta-box::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(41,22,12,.34);
+    }
+
+    .cta-inner{
+      position:relative;
+      z-index:1;
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:20px;
+      align-items:center;
+    }
+
+    .cta-inner h3{
+      margin:0 0 10px;
+      font-size:clamp(1.7rem, 2.5vw, 3rem);
+      line-height:1.08;
+    }
+
+    .cta-inner p{
+      margin:0;
+      color:rgba(255,255,255,.88);
+      line-height:1.75;
+    }
+
+    .cta-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      justify-content:flex-end;
+    }
+
+    .contact-grid{
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:16px;
+    }
+
+    .contact-card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:20px;
+      box-shadow:var(--shadow);
+    }
+
+    .contact-card small{
+      display:block;
+      margin-bottom:8px;
+      color:var(--muted);
+      font-size:.78rem;
+      text-transform:uppercase;
+      letter-spacing:.8px;
+      font-weight:700;
+    }
+
+    .contact-card strong{
+      display:block;
+      color:var(--brown);
+      line-height:1.55;
+      font-size:1rem;
+    }
+
+    footer{
+      padding:20px 0 38px;
+    }
+
+    .footer-box{
+      border-top:1px solid var(--line);
+      padding-top:18px;
+      display:flex;
+      justify-content:space-between;
+      gap:14px;
+      flex-wrap:wrap;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+
+    .floating-wa{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:80;
+      width:62px;
+      height:62px;
+      border-radius:50%;
+      background:var(--wa);
+      color:#fff;
+      display:grid;
+      place-items:center;
+      box-shadow:0 18px 35px rgba(37,211,102,.32);
+      font-size:28px;
+    }
+
+    .note{
+      margin-top:10px;
+      color:var(--muted);
+      font-size:.9rem;
+    }
+
+    @media (max-width: 1100px){
+      .hero-wrap,
+      .cta-inner,
+      .special-band,
+      .trust-grid{
+        grid-template-columns:1fr;
+      }
+
+      .gallery-grid{
+        grid-template-columns:1fr;
+      }
+
+      .gallery-tall,
+      .gallery-small{
+        min-height:auto;
+      }
+
+      .contact-grid{
+        grid-template-columns:repeat(2, 1fr);
+      }
+
+      .mini-grid{
+        grid-template-columns:repeat(2, 1fr);
+      }
+
+      .special-pills,
+      .cta-actions{
+        justify-content:flex-start;
+      }
+    }
+
+    @media (max-width: 760px){
+      .nav{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .nav-links{
+        width:100%;
+        justify-content:flex-start;
+      }
+
+      .hero-left{
+        padding:24px 20px;
+      }
+
+      .hero-right,
+      .hero-card{
+        min-height:420px;
+      }
+
+      .price-stack{
+        grid-template-columns:1fr;
+      }
+
+      .mini-grid,
+      .menu-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
+      .section{
+        padding:28px 0;
+      }
+
+      .cta-box{
+        padding:24px 18px;
+      }
+
+      .btn{
+        width:100%;
+      }
+
+      .hero-actions{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">🎂</div>
+        <div class="brand-text">
+          <h1>Cake Slice</h1>
+          <p>Premium Cake Shop & Cafe • Sahakar Nagar</p>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#special">Special</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="https://wa.me/918855932284?text=Hi%20Cake%20Slice%2C%20I%20want%20to%20order%20a%20cake." target="_blank">
+          Order on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container hero-wrap">
+      <div class="hero-left">
+        <div class="eyebrow">✨ Freshly Made • Premium Presentation • Loved by Customers</div>
+        <h2>
+          Premium Cakes & Dessert Bowls from <span>Cake Slice</span>
+        </h2>
+        <p>
+          Welcome to Cake Slice, your premium cake shop and cafe in Sahakar Nagar.
+          From elegant custom cakes to rich dessert bowls, everything is made to look beautiful,
+          taste fresh, and impress instantly.
+        </p>
+
+        <div class="hero-points">
+          <span>Mini Cakes Starting ₹120</span>
+          <span>Dessert Bowls Starting ₹99</span>
+          <span>Delivery Available</span>
+          <span>Custom Cakes</span>
+          <span>Eggless Options</span>
+          <span>Open 10 AM to 9 PM</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/918855932284?text=Hi%20Cake%20Slice%2C%20I%20want%20to%20order%20a%20cake." target="_blank">
+            📲 Order Now on WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#menu">
+            View Signature Menu
+          </a>
+        </div>
+
+        <div class="note">
+          Sahakar Nagar • Order Online • Delivery Available • Premium Demo Website
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <img src="shop-front.jpg" alt="Cake Slice shop front in Sahakar Nagar" />
+          <div class="hero-overlay"></div>
+
+          <div class="price-stack">
+            <div class="price-box">
+              <small>Starting Offer</small>
+              <strong>Mini Cakes ₹120</strong>
+            </div>
+            <div class="price-box">
+              <small>Customer Favourite</small>
+              <strong>Dessert Bowls ₹99</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="special">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>Why this website will pull customers fast</h3>
+          <p>
+            Strong price highlights, premium visuals, real shop photos, trust-building details,
+            and one-click WhatsApp ordering — exactly what a local cake client needs to feel confident.
+          </p>
+        </div>
+      </div>
+
+      <div class="mini-grid">
+        <div class="mini-card">
+          <div class="mini-icon">₹</div>
+          <h4>Fast Value Highlight</h4>
+          <p>Mini Cakes starting at ₹120 and Dessert Bowls starting at ₹99 are shown at the top for quick attraction.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">🎨</div>
+          <h4>Premium Brand Feel</h4>
+          <p>Light luxury design, soft gold palette, classy spacing, and premium product visuals build instant trust.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">🚚</div>
+          <h4>Local Selling Angle</h4>
+          <p>Delivery available, custom cake orders, and Sahakar Nagar location make the shop feel active and reliable.</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-icon">📲</div>
+          <h4>Direct Order Flow</h4>
+          <p>WhatsApp ordering button is always visible so customer interest turns into enquiry immediately.</p>
+        </div>
+      </div>
+
+      <div class="special-band">
+        <div>
+          <h4>Special Customer Hook</h4>
+          <p>
+            Premium cakes for birthdays, celebrations, gifting, and instant sweet cravings.
+            Beautiful presentation, eggless options, custom designs, and convenient ordering in one place.
+          </p>
+        </div>
+        <div class="special-pills">
+          <span>Mini Cake ₹120+</span>
+          <span>Dessert Bowl ₹99+</span>
+          <span>Custom Cakes</span>
+          <span>Delivery Available</span>
+          <span>Eggless Options</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>Signature Dessert Bowl Menu</h3>
+          <p>
+            Carefully corrected menu spellings and clean premium presentation for a more professional customer experience.
+          </p>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div>
+            <h4>Strawberry Velvet Bowl</h4>
+            <p>Soft, creamy, rich, and premium-looking dessert bowl perfect for fresh fruit lovers.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹170 / ₹300</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Magic Nutella Bowl</h4>
+            <p>Loaded with chocolatey richness and indulgent dessert layering for premium cravings.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹170 / ₹300</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Kit Kat Bowl</h4>
+            <p>Crispy, chocolaty, and loved by kids as well as chocolate dessert lovers.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹120 / ₹250</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Choco Pie Bowl</h4>
+            <p>Soft creamy dessert bowl with rich chocolate flavour and satisfying texture.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹120 / ₹250</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Oreo Bowl</h4>
+            <p>Cookies-and-cream style dessert bowl with a strong visual and taste appeal.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹120 / ₹250</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Dark Chocolate Bowl</h4>
+            <p>Deep chocolate flavour for premium dessert lovers who enjoy richer sweetness.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹99 / ₹200</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Lotus Biscoff Bowl</h4>
+            <p>Premium cafe-style bowl with signature biscoff profile and high visual appeal.</p>
+          </div>
+          <div class="menu-price">
+            <small>Small / Large</small>
+            <strong>₹150 / ₹300</strong>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <h4>Special Quick Order Picks</h4>
+            <p>Mini Cakes starting at ₹120 and Dessert Bowls starting at ₹99 — perfect for instant orders and gifting.</p>
+          </div>
+          <div class="menu-price">
+            <small>Best Sellers</small>
+            <strong>From ₹99</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>Fresh from our display & custom orders</h3>
+          <p>
+            Real photos of Cake Slice create trust immediately. Premium website + real display visuals = strong client closing power.
+          </p>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card gallery-tall">
+          <img src="display-main.jpg" alt="Cake Slice premium cake display counter" />
+        </div>
+
+        <div class="gallery-column">
+          <div class="gallery-card gallery-small">
+            <img src="custom-cake.jpg" alt="Custom birthday cake from Cake Slice" />
+          </div>
+          <div class="gallery-card gallery-small">
+            <img src="special-cake.jpg" alt="Special premium cake from Cake Slice" />
+          </div>
+        </div>
+
+        <div class="gallery-column">
+          <div class="gallery-card gallery-small">
+            <img src="display-wide.jpg" alt="Wide view of Cake Slice cake display" />
+          </div>
+          <div class="gallery-card gallery-small">
+            <img src="menu-note.jpg" alt="Cake Slice dessert bowl menu reference" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container trust-grid">
+      <div class="trust-card">
+        <h4>What customers are looking for</h4>
+        <p>
+          Local cake buyers usually want three things fast — good-looking cakes, quick order confirmation,
+          and easy price understanding. This site is built exactly around that buying behaviour.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-dot">✓</div>
+            <div>
+              <strong>Premium Visuals</strong>
+              <span>Clean sections, luxury bakery colors, real product photos, and attractive CTA layout.</span>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-dot">✓</div>
+            <div>
+              <strong>Easy Ordering</strong>
+              <span>Customer can directly click and order on WhatsApp without confusion.</span>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-dot">✓</div>
+            <div>
+              <strong>Trust Signals</strong>
+              <span>Sahakar Nagar location, opening hours, delivery available, custom cakes, and eggless options.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <h4>Perfect for birthdays, gifting & sweet cravings</h4>
+        <p>
+          Cake Slice is positioned as a premium local shop for celebration cakes, custom birthday designs,
+          dessert bowls, and everyday fresh cake orders.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-dot">🎂</div>
+            <div>
+              <strong>Mini Cakes Starting ₹120</strong>
+              <span>Strong value point for walk-in and quick online orders.</span>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-dot">🍨</div>
+            <div>
+              <strong>Dessert Bowls Starting ₹99</strong>
+              <span>Affordable premium-style sweet option that pulls attention instantly.</span>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-dot">🚚</div>
+            <div>
+              <strong>Delivery + Custom Orders</strong>
+              <span>Useful for birthday surprise orders, family events, and last-minute celebration plans.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-inner">
+          <div>
+            <h3>Make every celebration sweeter with Cake Slice</h3>
+            <p>
+              Order premium cakes, dessert bowls, custom celebration cakes, and fresh eggless options.
+              Perfect for birthdays, gifting, family moments, and everyday cravings.
+            </p>
+          </div>
+
+          <div class="cta-actions">
+            <a class="btn btn-wa" href="https://wa.me/918855932284?text=Hi%20Cake%20Slice%2C%20I%20want%20to%20order%20a%20cake." target="_blank">
+              WhatsApp: +91 88559 32284
+            </a>
+            <a class="btn btn-outline" href="tel:+918855932284">
+              Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>Visit or order from Cake Slice</h3>
+          <p>
+            Premium cake shop and cafe experience in Sahakar Nagar with convenient ordering and custom cake support.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <small>Shop Name</small>
+          <strong>Cake Slice</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Location</small>
+          <strong>Sahakar Nagar, Pune</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Opening Hours</small>
+          <strong>10:00 AM to 9:00 PM</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>WhatsApp / Call</small>
+          <strong>+91 88559 32284</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Order Type</small>
+          <strong>Online Orders & Store Pickup</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Delivery</small>
+          <strong>Available</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Custom Cakes</small>
+          <strong>Available for Special Occasions</strong>
+        </div>
+
+        <div class="contact-card">
+          <small>Eggless Options</small>
+          <strong>Available</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-box">
+      <div>© 2026 Cake Slice • Premium Cake Shop & Cafe</div>
+      <div>Sahakar Nagar • Fresh Cakes • Dessert Bowls • Custom Orders</div>
+    </div>
+  </footer>
+
+  <a
+    class="floating-wa"
+    href="https://wa.me/918855932284?text=Hi%20Cake%20Slice%2C%20I%20want%20to%20order%20a%20cake."
+    target="_blank"
+    aria-label="Order on WhatsApp"
+    title="Order on WhatsApp"
+  >💬</a>
+
+</body>
+</html>
